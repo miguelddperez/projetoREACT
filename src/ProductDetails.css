@@ -1,0 +1,14 @@
+.product {
+  text-align: center;
+  padding: 40px;
+}
+.product button {
+  background-color: #61dafb;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.product button:hover {
+  background-color: #21a1f1;
+  color: white;
+}
